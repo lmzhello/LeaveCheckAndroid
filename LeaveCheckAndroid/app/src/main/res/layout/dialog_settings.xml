@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <RadioGroup
+        android:id="@+id/rgFusionMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp">
+
+        <RadioButton
+            android:id="@+id/rbSmart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="智能融合（GPS超围栏 且 Wi-Fi变弱，或Wi-Fi断开）" />
+
+        <RadioButton
+            android:id="@+id/rbOr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="极速灵敏（GPS超围栏 或 Wi-Fi变弱即触发）" />
+
+        <RadioButton
+            android:id="@+id/rbWifiOnly"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="仅 Wi-Fi 强弱（写字楼/商场防定位漂移）" />
+    </RadioGroup>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="防抖确认倒计时（秒）">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etDebounce"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:text="5" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

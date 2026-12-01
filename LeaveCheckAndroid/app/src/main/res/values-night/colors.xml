@@ -1,0 +1,12 @@
+<resources>
+    <color name="brand_primary">#6BC4AF</color>
+    <color name="brand_primary_dark">#1F5C4E</color>
+    <color name="brand_secondary">#F28D73</color>
+    <color name="surface_bg">#141716</color>
+    <color name="card_bg">#1E2422</color>
+    <color name="text_primary">#F4F2EC</color>
+    <color name="text_secondary">#9BA8A3</color>
+    <color name="status_safe">#6BC4AF</color>
+    <color name="status_warn">#F0A85B</color>
+    <color name="status_alert">#F28D73</color>
+</resources>
